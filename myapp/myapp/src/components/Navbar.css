@@ -1,0 +1,88 @@
+.navbar.bg-transparent {
+   /* Very light tint so the existing background stays clearly visible */
+   background: linear-gradient(90deg, rgba(3, 37, 23, 0.22), rgba(12, 83, 53, 0.16));
+   backdrop-filter: blur(12px);
+   -webkit-backdrop-filter: blur(12px);
+   border-bottom: 1px solid rgba(232, 245, 233, 0.15);
+   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+   position: sticky;
+   top: 0;
+   z-index: 1030;
+   transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+   min-height: 64px;
+}
+
+.navbar.bg-transparent:hover {
+   box-shadow: 0 5px 18px rgba(0, 0, 0, 0.22);
+}
+
+.royal-brand {
+   font-weight: 700;
+   letter-spacing: 0.06em;
+   text-transform: uppercase;
+   color: #e8f5e9 !important;
+}
+
+/* Ensure brand, links, and buttons are vertically centered */
+.navbar .container-fluid {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-item {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-nav .nav-link {
+  padding-top: 0.4rem;
+  padding-bottom: 0.4rem;
+}
+
+.navbar-dark .navbar-toggler {
+   border-color: rgba(232, 245, 233, 0.6);
+}
+
+.navbar-dark .navbar-toggler-icon {
+   filter: drop-shadow(0 0 3px rgba(0, 0, 0, 0.5));
+ }
+
+ .royal-link {
+   position: relative;
+   color: #e0f2f1 !important;
+   margin: 0 0.6rem;
+   font-weight: 500;
+   letter-spacing: 0.02em;
+   transition: color 0.2s ease;
+ }
+
+ .royal-link::after {
+   content: "";
+   position: absolute;
+   left: 0;
+   bottom: -4px;
+   width: 0;
+   height: 2px;
+   background: linear-gradient(90deg, #a5d6a7, #c5e1a5);
+   border-radius: 999px;
+   transition: width 0.25s ease;
+ }
+
+ .royal-link:hover::after,
+ .royal-link:focus::after {
+   width: 100%;
+ }
+
+ .royal-link:hover,
+ .royal-link:focus {
+   color: #ffffff !important;
+ }
+
+ .navbar-nav .nav-link.btn-link {
+   text-decoration: none;
+ }

@@ -1,0 +1,77 @@
+.government-schemes {
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+  }
+  
+  h1 {
+    text-align: center;
+    color: #333;
+  }
+  
+  .filter-section {
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-weight: bold;
+    margin-right: 10px;
+  }
+  
+  select {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+  }
+  
+  .scheme-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .scheme-item {
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .scheme-item:hover {
+    background-color: #f0f0f0;
+  }
+  
+  .scheme-item h3 {
+    margin: 0;
+    color: #007bff;
+  }
+  
+  .scheme-item p {
+    margin: 5px 0;
+    color: #555;
+  }
+  
+  .scheme-details {
+    margin-top: 20px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background-color: #fff;
+  }
+  
+  .scheme-details h2 {
+    margin-top: 0;
+    color: #333;
+  }
+  
+  .scheme-details p {
+    margin: 10px 0;
+    color: #555;
+  }
